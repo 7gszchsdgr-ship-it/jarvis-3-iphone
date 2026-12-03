@@ -48,7 +48,7 @@ label{display:block;color:var(--muted);font-size:12px;margin:0 0 7px}select,butt
 <script>
 const state=document.querySelector('#state'), transcript=document.querySelector('#transcript'), lang=document.querySelector('#lang');
 
-async function say(text) {
+async function say(text) { 
   if (!("speechSynthesis" in window)) {
     state.textContent = "Voice is not supported";
     return;
